@@ -1,0 +1,111 @@
+/* AddContent.css */
+
+.wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-image: url("/public/images/c.jpeg"); 
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding-top: 60px; /* ✅ Add spacing from the top */
+  box-sizing: border-box; /* Ensure padding doesn’t overflow */
+  }
+  
+  .add_content_container {
+    background-color: rgba(255, 255, 255, 0.9);
+    padding: 20px;
+    border-radius: 10px;
+    width: 800px;
+    min-height: 800px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+    overflow-y: auto;
+  }
+  
+  
+
+form > div {
+    margin-bottom: 1rem;
+}
+
+button {
+    margin-right: 10px;
+}
+
+.status-message {
+    color: green;
+    font-weight: bold;
+    margin-bottom: 1rem;
+}
+
+.content-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 1.5rem;
+    margin-top: 1rem;
+}
+
+.content-card {
+    border: 1px solid #ddd;
+    padding: 1rem;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    background: #fff;
+    transition: transform 0.2s;
+}
+
+.content-card:hover {
+    transform: scale(1.02);
+}
+
+.content-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.badge {
+    padding: 0.3rem 0.6rem;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    color: #fff;
+    text-transform: uppercase;
+}
+
+.badge-video { background-color: #6511da; }
+.badge-pdf   { background-color: #2980b9; }
+.badge-image { background-color: #27ae60; }
+.badge-text  { background-color: #8e44ad; }
+
+.upload-button {
+    margin-top: 0.5rem;
+    display: inline-block;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    margin-top: 20px;
+    border-radius: 5px;
+
+}
+.cancel-button {
+    margin-top: 0.5rem;
+    display: inline-block;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    margin-top: 20px;
+    border-radius: 5px;
+
+}
+
+.view-button:hover {
+    background-color: #2980b9;
+}
+
+
+  
